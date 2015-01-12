@@ -1,4 +1,7 @@
 # Amanda Todd
+## contact
+* email
+* phone
 ## my bio
 
 things about me
@@ -11,3 +14,5 @@ things about me
 ## work experience
 * exp A
 * exp B
+
+
